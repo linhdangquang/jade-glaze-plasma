@@ -48,8 +48,8 @@ parser.set('Greeter', 'WallpaperPlugin', 'org.kde.image') if parser.has_section(
 section = 'Greeter][Wallpaper][org.kde.image][General'
 if not parser.has_section(section):
     parser.add_section(section)
-parser.set(section, 'Image', 'file:///usr/share/wallpapers/JadeGlaze/')
-parser.set(section, 'PreviewImage', 'file:///usr/share/wallpapers/JadeGlaze/')
+parser.set(section, 'Image', 'file:///usr/share/wallpapers/JadeGlaze/contents/images/jade-glaze.png')
+parser.set(section, 'PreviewImage', 'file:///usr/share/wallpapers/JadeGlaze/contents/images/jade-glaze.png')
 with path.open('w', encoding='utf-8') as handle:
     parser.write(handle, space_around_delimiters=False)
 PYP

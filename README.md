@@ -64,7 +64,7 @@ Fedora KDE uses **Plasma Login Manager** (not SDDM). It cannot read user themes,
 sudo tools/install-system-theme.sh
 ```
 
-That installs the theme, colors, icons, the lock wallpaper and a `JadeGlaze` wallpaper package into `/usr/share`, writes the greeter user's `kdeglobals`/`plasmarc` in `/var/lib/plasmalogin/.config`, and points the login wallpaper at `/usr/share/wallpapers/JadeGlaze/` in `/etc/plasmalogin.conf`. Plasma Login Manager does not load Plasma styles for its own interface, so the login screen gets the Jade Glaze wallpaper and accent colours while its controls stay native. If the greeter cannot load the wallpaper it falls back to the Fedora default, so the login screen stays usable.
+That installs the theme, colors, icons, the lock wallpaper and a `JadeGlaze` wallpaper package into `/usr/share`, writes the greeter user's `kdeglobals`/`plasmarc` in `/var/lib/plasmalogin/.config`, and points the login wallpaper at `/usr/share/wallpapers/JadeGlaze/contents/images/jade-glaze.png` in `/etc/plasmalogin.conf`. Plasma Login Manager does not load Plasma styles for its own interface, so the login screen gets the Jade Glaze wallpaper and accent colours while its controls stay native. If the greeter cannot load the wallpaper it falls back to the Fedora default, so the login screen stays usable.
 
 ## Layout
 
