@@ -65,7 +65,7 @@ At 1536 × 864 logical pixels, place the 476-pixel clock and status widget about
 
 ## Elevation & Depth
 
-The rounded panel uses a frosted, translucent celadon surface: a vertical light sheen over a stronger KWin blur and background contrast. With Better Blur DX installed, app windows listed by the Jade Glaze Glass KWin script turn 85% opaque and pick up the same blur. The widgets are flat with thin mineral-green borders. Broad painted bands carry the visual depth within the wallpaper.
+The rounded panel uses a frosted, translucent celadon surface: a vertical light sheen over a stronger KWin blur and background contrast. App windows use Kvantum's Jade Glaze style, which paints toolbars, sidebars and window backgrounds translucent while text stays opaque, so glass never softens type. Better Blur DX frosts those surfaces. The widgets are flat with thin mineral-green borders. Broad painted bands carry the visual depth within the wallpaper.
 
 ## Shapes
 
