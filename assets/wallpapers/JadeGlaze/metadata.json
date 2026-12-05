@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Id": "JadeGlaze",
+        "Name": "Jade Glaze",
+        "License": "CC-BY-SA-4.0",
+        "Authors": [
+            {
+                "Name": "Jade Glaze"
+            }
+        ]
+    }
+}

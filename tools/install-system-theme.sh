@@ -6,6 +6,8 @@ root=$(cd "$(dirname "$0")/.." && pwd)
 assets="$root/assets"
 
 install -d /usr/share/plasma/desktoptheme /usr/share/color-schemes /usr/share/icons /usr/share/wallpapers /etc/xdg
+rm -rf /usr/share/wallpapers/JadeGlaze
+cp -a "$assets/wallpapers/JadeGlaze" /usr/share/wallpapers/JadeGlaze
 rm -rf /usr/share/plasma/desktoptheme/jade-glaze
 cp -a "$assets/plasma/desktoptheme/jade-glaze" /usr/share/plasma/desktoptheme/jade-glaze
 cp -a "$assets/color-schemes/JadeGlaze.colors" /usr/share/color-schemes/JadeGlaze.colors
@@ -34,14 +36,23 @@ chmod 644 /etc/xdg/kdeglobals /etc/xdg/plasmarc /etc/xdg/kscreenlockerrc
 
 # Plasma Login Manager keeps its own greeter home and reads plasmalogin.conf for the wallpaper.
 login_home=/var/lib/plasmalogin
-install -d /etc/plasmalogin.conf.d
-cat > /etc/plasmalogin.conf.d/50-jade-wallpaper.conf <<'EOF'
-[Greeter]
-WallpaperPlugin=org.kde.image
-
-[Greeter][Wallpaper][org.kde.image][General]
-Image=file:///usr/share/wallpapers/jade-glaze-desktop.svg
-EOF
+rm -f /etc/plasmalogin.conf.d/50-jade-wallpaper.conf
+python3 - <<'PYP'
+import configparser
+from pathlib import Path
+path = Path('/etc/plasmalogin.conf')
+parser = configparser.RawConfigParser(strict=False, delimiters=('=',))
+parser.optionxform = str
+parser.read(path, encoding='utf-8')
+parser.set('Greeter', 'WallpaperPlugin', 'org.kde.image') if parser.has_section('Greeter') else (parser.add_section('Greeter'), parser.set('Greeter', 'WallpaperPlugin', 'org.kde.image'))
+section = 'Greeter][Wallpaper][org.kde.image][General'
+if not parser.has_section(section):
+    parser.add_section(section)
+parser.set(section, 'Image', 'file:///usr/share/wallpapers/JadeGlaze/')
+parser.set(section, 'PreviewImage', 'file:///usr/share/wallpapers/JadeGlaze/')
+with path.open('w', encoding='utf-8') as handle:
+    parser.write(handle, space_around_delimiters=False)
+PYP
 if [ -d "$login_home" ]; then
     python3 - "$login_home" <<'PY'
 import configparser
