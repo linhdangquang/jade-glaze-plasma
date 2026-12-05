@@ -4,6 +4,7 @@ description: A light celadon design for Fedora KDE Plasma.
 colors:
   celadon-ground: "#e7f4ee"
   window-surface: "#f4fbf7"
+  glass-surface: "#cfe6da"
   view-surface: "#e2f1e9"
   active-header: "#cee4d9"
   mineral-rule: "#c2dacf"
@@ -65,7 +66,7 @@ At 1536 × 864 logical pixels, place the 476-pixel clock and status widget about
 
 ## Elevation & Depth
 
-The rounded panel uses a frosted, translucent celadon surface: a vertical light sheen over a stronger KWin blur and background contrast. App windows use Kvantum's Jade Glaze style, which paints toolbars, sidebars and window backgrounds translucent (20% reduced opacity) while text stays opaque, so glass never softens type. GTK and Electron windows get a light 95% glass from a KWin script. Better Blur DX frosts those surfaces. The widgets are flat with thin mineral-green borders. Broad painted bands carry the visual depth within the wallpaper.
+The rounded panel uses a frosted, translucent celadon surface: a vertical light sheen over a stronger KWin blur and background contrast. App windows use Kvantum's Jade Glaze style, which paints toolbars, sidebars and window backgrounds translucent (34% reduced opacity) while text stays opaque, so glass never softens type. GTK and Electron windows get a light 95% glass from a KWin script. Better Blur DX frosts those surfaces. The widgets are flat with thin mineral-green borders. Broad painted bands carry the visual depth within the wallpaper.
 
 ## Shapes
 
