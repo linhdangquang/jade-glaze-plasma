@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1536 864" aria-labelledby="title">
+  <title id="title">Men Ngọc — fractured jade glaze</title>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#eaf3eb"/>
+      <stop offset=".55" stop-color="#e0eee5"/>
+      <stop offset="1" stop-color="#cce4d9"/>
+    </linearGradient>
+    <radialGradient id="kiln-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(257 271) scale(792 643)">
+      <stop stop-color="#f8f0dc" stop-opacity=".66"/>
+      <stop offset=".53" stop-color="#f9f3e4" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#f9f3e4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hairline" gradientUnits="userSpaceOnUse" x1="20" y1="758" x2="826" y2="548">
+      <stop stop-color="#497969" stop-opacity=".17"/>
+      <stop offset=".65" stop-color="#668f7e" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#668f7e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stone" x1=".1" y1="0" x2="1" y2="1">
+      <stop stop-color="#d6e9d9"/>
+      <stop offset=".51" stop-color="#9ac6b5"/>
+      <stop offset="1" stop-color="#5e9e8e"/>
+    </linearGradient>
+    <linearGradient id="glaze" x1="0" y1="0" x2=".96" y2=".79">
+      <stop stop-color="#78ae9c"/>
+      <stop offset=".48" stop-color="#39796d"/>
+      <stop offset=".77" stop-color="#234f4b"/>
+      <stop offset="1" stop-color="#3c8475"/>
+    </linearGradient>
+    <path id="body" d="M1536 5C1221-32 939 134 902 381S1035 744 1308 847L1536 864V663C1323 654 1084 590 1082 415S1283 154 1536 184Z"/>
+    <clipPath id="rim"><use xlink:href="#body"/></clipPath>
+  </defs>
+  <defs>
+    <linearGradient id="night-veil" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="864">
+      <stop stop-color="#123a36" stop-opacity=".9"/>
+      <stop offset=".34" stop-color="#153f3a" stop-opacity=".68"/>
+      <stop offset=".58" stop-color="#19443e" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#19443e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h1536v864H0z"/>
+  <path fill="url(#kiln-light)" d="M0 0h1536v864H0z"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#fcfaf0" stroke-opacity=".59" stroke-width="1.6" d="M-32 753C148 792 293 720 401 655S615 533 802 522C842 519 874 512 897 503"/>
+    <path stroke="#f7faf0" stroke-opacity=".77" d="M-21 771C154 803 300 735 411 669S633 542 808 532C846 530 883 522 907 510M-34 792C153 821 307 750 422 681S637 553 793 545" />
+    <path stroke="url(#hairline)" d="M-5 639l49 4 45 29 64-15 49 21 56-13 45-37 64-3 24-24 63-16 35-48 60-28 15-54 57-32 16-56 56-18 29-38m-568 346-21-40 23-43m46 104 23 35-12 47 30 37-5 51m65-220 15 42 49 20 22 42-14 49 23 31m46-227 56 9 35 35 63 4 37 34 66-8m-162-150 39 20 59-10 38 19 49-14" />
+  </g>
+  <use xlink:href="#body" fill="url(#stone)"/>
+  <path fill="#83b7a8" d="M1536 77C1285 87 1053 210 1030 393S1204 681 1536 755V643C1308 594 1166 517 1168 413S1314 244 1536 224Z"/>
+  <path fill="url(#glaze)" d="M1536 194C1303 208 1158 285 1158 416S1305 598 1536 654V565C1351 517 1273 481 1274 414S1363 340 1536 316Z"/>
+  <path fill="#9ac6b5" fill-opacity=".42" d="M1536 253C1367 266 1194 329 1200 416C1206 504 1352 566 1536 605V565C1351 517 1273 481 1274 414S1363 340 1536 316Z"/>
+  <g fill="none" stroke="#f4fbf7">
+    <path opacity=".72" stroke-width="1.65" d="M1536 118C1227 127 1087 269 1081 413S1228 654 1536 706"/>
+    <path opacity=".56" stroke-width=".75" d="M1536 134C1267 133 1101 270 1092 415S1240 645 1536 688M1536 153C1319 162 1117 273 1103 412S1261 643 1536 674"/>
+    <path opacity=".45" stroke-width=".8" d="M1536 217C1343 228 1189 296 1183 414S1342 585 1536 629M1536 242C1354 259 1201 317 1197 415S1354 570 1536 609M1536 285C1409 285 1245 345 1242 415S1380 535 1536 578"/>
+    <g clip-path="url(#rim)" stroke-linecap="round" stroke-linejoin="round">
+      <path opacity=".8" stroke-width="1.55" d="M1135 120l38 37-13 38 60 46-16 29 47 35m-98 281-39 10-3 44-58 27-14 28m387 25-26 21 9 29-41 29 11 44"/>
+      <path opacity=".55" stroke-width=".85" d="M1173 157l34 3 20 25 28-2m-95 12-42 7-23 28m109 40-24 10-11 33m-55 283-22-17-26 2-23-21m68 80 31 11 17 30m-106-14-25-16-27 10m399 80-27-9-30 11m66 27 32 11 17-8"/>
+      <path opacity=".22" stroke-width=".9" d="M1536 26C1210 6 957 168 925 389S1065 724 1337 823M1536 44C1227 21 977 203 953 396S1095 724 1383 828M1536 61C1244 46 995 220 985 392S1122 718 1435 827"/>
+    </g>
+  </g>
+<path fill="url(#night-veil)" d="M0 0h1536v864H0z"/>
+</svg>

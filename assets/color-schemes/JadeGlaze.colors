@@ -111,8 +111,8 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [Colors:View]
-BackgroundAlternate=244,251,247
-BackgroundNormal=253,255,254
+BackgroundAlternate=213,235,224
+BackgroundNormal=226,241,233
 DecorationFocus=47,112,101
 DecorationHover=47,112,101
 ForegroundActive=43,102,92
@@ -125,8 +125,8 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [Colors:Window]
-BackgroundAlternate=206,228,217
-BackgroundNormal=244,251,247
+BackgroundAlternate=214,234,224
+BackgroundNormal=240,249,244
 DecorationFocus=47,112,101
 DecorationHover=47,112,101
 ForegroundActive=43,102,92

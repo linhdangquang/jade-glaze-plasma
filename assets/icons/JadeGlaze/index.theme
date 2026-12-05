@@ -1,8 +1,22 @@
 [Icon Theme]
 Name=Jade Glaze
-Comment=Jade folder and launcher icons over Breeze
+Comment=Celadon folders and KDE app icons over Breeze
 Inherits=breeze,hicolor
-Directories=scalable/places
+Directories=scalable/apps,scalable/places,scalable/mimetypes
+
+[scalable/mimetypes]
+Size=48
+MinSize=16
+MaxSize=256
+Type=Scalable
+Context=MimeTypes
+
+[scalable/apps]
+Size=48
+MinSize=16
+MaxSize=256
+Type=Scalable
+Context=Applications
 
 [scalable/places]
 Size=48

@@ -1,9 +1,18 @@
 {
     "KPlugin": {
-        "Id": "jade-glaze",
-        "Name": "Jade Glaze",
+        "Id": "men-ngoc",
+        "Name": "Men Ngọc",
         "Description": "A celadon panel with Breeze controls",
         "Version": "1.0"
+    },
+    "BlurBehindEffect": {
+        "enabled": true
+    },
+    "ContrastEffect": {
+        "enabled": true,
+        "contrast": 0.62,
+        "intensity": 0.68,
+        "saturation": 1.15
     },
     "X-Plasma-API": "5.0"
 }

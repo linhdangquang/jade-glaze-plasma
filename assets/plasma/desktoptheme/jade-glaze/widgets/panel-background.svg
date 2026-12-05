@@ -1,9 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <g fill="#f0f9f4" fill-opacity=".74" stroke="none">
+  <defs>
+    <linearGradient id="glass" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="64">
+      <stop stop-color="#fcfffd" stop-opacity=".56"/>
+      <stop offset=".45" stop-color="#f1f9f5" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#dbeee5" stop-opacity=".26"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#glass)" stroke="none">
     <rect id="center" x="16" y="16" width="32" height="32"/>
     <g id="top">
       <rect x="16" y="1" width="32" height="15"/>
-      <path fill="#89b6a8" fill-opacity=".9" d="M16 0h32v1H16z"/>
+      <path fill="#ffffff" fill-opacity=".72" d="M16 0h32v1H16z"/>
     </g>
     <g id="bottom">
       <rect x="16" y="48" width="32" height="15"/>

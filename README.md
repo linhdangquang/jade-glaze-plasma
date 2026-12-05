@@ -11,6 +11,7 @@ A celadon desktop theme for KDE Plasma 6: a fractured jade wallpaper, a transluc
 | Plasma Style | Jade Glaze |
 | Colors | Jade Glaze |
 | Icons | Jade Glaze |
+| Cursor theme | Jade Glaze Cursors |
 | Desktop widget | Jade Glaze · Clock & System |
 | Optional standalone widget | Jade Glaze · Storage |
 | Splash Screen | Jade Glaze |
@@ -26,14 +27,46 @@ mkdir -p "$data_home"
 cp -a assets/. "$data_home/"
 ```
 
-1. In **System Settings**, search for **Plasma Style**, **Colors**, **Icons**, and **Splash Screen**. Choose the matching Jade Glaze entry in each panel. The splash is shown after signing in; this is not an SDDM login theme.
+If **Jade Glaze Cursors** does not appear in System Settings, make it available in the legacy cursor search path as well:
+
+```sh
+mkdir -p "$HOME/.icons"
+ln -s "${XDG_DATA_HOME:-$HOME/.local/share}/icons/JadeGlazeCursors" "$HOME/.icons/JadeGlazeCursors"
+```
+
+1. In **System Settings**, search for **Plasma Style**, **Colors**, **Icons**, **Cursors**, and **Splash Screen**. Choose the matching Jade Glaze entry in each panel. The splash is shown after signing in; this is not an SDDM login theme.
 2. Open the desktop wallpaper settings and select `jade-glaze/jade-glaze.svg` from the data directory above.
 3. In desktop edit mode, add **Jade Glaze · Clock & System**. The clock opens the calendar. CPU, RAM, and storage depend on Plasma’s system-monitor sensors. The portable widgets default to aggregate storage so they do not require a machine-specific disk ID.
-4. To recreate the dock, edit your existing bottom panel. Set it to **Floating**, **Fit Content**, centered, and about **52 px** tall. Set opacity to **Translucent**, and enable **Blur** under **Desktop Effects**. Choose **Windows Go Below** if you want maximized windows to appear behind the dock.
-5. Optional: in the Application Launcher settings, choose `jade-glaze-launcher` as its icon.
+4. To recreate the two-panel layout, add an always-visible, full-width top panel around **34 px** tall. Put **Application Launcher**, **Global Menu**, and a flexible **Panel Spacer** on the left; put **System Tray**, **Digital Clock**, and **Show Desktop** on the right. Global Menu only appears for apps that export an application menu.
+5. Keep **Icons-only Task Manager** in the bottom panel. Set the panel to **Floating**, **Fit Content**, centered, and about **52 px** tall. Set opacity to **Translucent**, enable **Blur** under **Desktop Effects**, and set visibility to **Dodge Windows**. The dock stays available on the desktop, hides when a window reaches the bottom edge, and can be revealed from that edge. Set both panels to **Translucent** for the frosted effect.
+6. In **System Settings → Desktop Effects → Blur**, set **Blur strength** to **15** and lower **Noise strength** (about **3**) for a smooth glass look. The Plasma Style also enables background contrast and blur behind the panels.
+7. Optional glass for app windows: Fedora does not ship KWin’s force-blur effect, so install **Better Blur DX** from the `track/misc` COPR (`kwin-effects-better-blur-dx`) or build it against your exact KWin version. Then disable **Blur**, enable **Better Blur DX**, and copy `assets/kwin/scripts/jade-glaze-glass` into your `kwin/scripts` data directory. This script makes Dolphin, Discover and System Settings 72% opaque so the effect can frost them. Browsers, editors and terminals stay opaque so their text keeps full contrast.
+8. Optional: in the Application Launcher settings, choose `jade-glaze-launcher` as its icon.
 
 The source collection was built on Fedora KDE with Plasma 6 and Wayland. For the original desktop composition, place the clock widget about one-third of the way down on the left.
+
+## Lock and login screen
+
+The lock screen uses `assets/jade-glaze/lock.svg`, a deep-jade night veil over the same ring so white lock-screen type keeps contrast. Select it under **System Settings → Screen Locking → Configure Appearance**, or copy this into `kscreenlockerrc`:
+
+```ini
+[Greeter]
+WallpaperPlugin=org.kde.image
+
+[Greeter][Wallpaper][org.kde.image][General]
+Image=file:///usr/share/wallpapers/jade-glaze-lock.svg
+```
+
+Fedora KDE uses **Plasma Login Manager** (not SDDM). It cannot read user themes, so install the fallback system-wide with admin rights:
+
+```sh
+sudo tools/install-system-theme.sh
+```
+
+That copies the theme, colors, icons and both wallpapers into `/usr/share` and writes `/etc/xdg/{kdeglobals,plasmarc,kscreenlockerrc}` so the greeter picks Jade Glaze instead of Breeze. Log out and back in to see it. If the greeter cannot load the theme it falls back to Breeze, so the login screen stays usable.
 
 ## Layout
 
 `assets/` mirrors the user data directory. `DESIGN.md` describes the palette, typography, and layout. The splash preview was captured from the running theme; the splash itself reads the local date on each launch.
+
+The icon theme covers the home folders, generic folders (including unthemed directories), Trash, network places, Dolphin, System Settings, Discover, and the launcher. App logos and file-type icons stay with Breeze so they remain recognizable. The cursor theme includes the arrow, link hand, text caret, and crosshair; other shapes inherit Breeze Light. Both scalable and Xcursor versions are included. To rebuild the Xcursor files after editing the SVGs, run `python3 tools/build-xcursors.py` with ImageMagick installed.
