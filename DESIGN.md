@@ -66,7 +66,7 @@ At 1536 × 864 logical pixels, place the 476-pixel clock and status widget about
 
 ## Elevation & Depth
 
-The rounded panel and dock are frosted celadon glass: a vertical sheen from 52% to 30% opacity over native KWin blur at strength 15 and noise 4, so the wallpaper's jade bands show through without softening labels. A hairline `#5d8f83` edge and a white top highlight keep the glass readable over pale wallpaper. App windows use Kvantum's Jade Glaze style, which paints toolbars and sidebars translucent while text stays opaque. Widgets stay flat with thin mineral-green borders, and broad painted bands carry the visual depth within the wallpaper.
+The rounded panel and dock are frosted celadon glass: a vertical sheen from 52% to 30% opacity over native KWin blur at strength 15 and noise 4, so the wallpaper's jade bands show through without softening labels. A hairline `#5d8f83` edge and a white top highlight keep the glass readable over pale wallpaper. App windows use Kvantum's Jade Glaze style: near-white translucent surfaces with jade selection and accents, while text stays opaque. Widgets stay flat with thin mineral-green borders, and broad painted bands carry the visual depth within the wallpaper.
 
 ## Shapes
 

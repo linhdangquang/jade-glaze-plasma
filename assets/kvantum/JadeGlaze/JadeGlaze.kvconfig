@@ -1,6 +1,6 @@
 [%General]
 author=Jade Glaze
-comment=Celadon glass for the Jade Glaze desktop
+comment=White surfaces with jade accents for the Jade Glaze desktop
 x11drag=all
 alt_mnemonic=true
 left_tabs=false
@@ -61,8 +61,8 @@ intensity=1.00
 joined_inactive_tabs=true
 no_inactiveness=false
 no_window_pattern=false
-reduce_menu_opacity=12
-reduce_window_opacity=34
+reduce_menu_opacity=0
+reduce_window_opacity=30
 respect_DE=true
 saturation=1.00
 scrollable_menu=true
