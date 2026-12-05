@@ -1,6 +1,5 @@
-// Kvantum already paints Qt apps translucent; this covers GTK and Electron apps.
+// Text-first apps (browsers, editors, terminals) stay opaque so their text keeps full contrast.
 const classes = [
-    "google-chrome",
     "tabby",
     "com.microsoft.VSCode",
     "ai.opencode.desktop",
