@@ -4,7 +4,7 @@ const classes = [
     "systemsettings",
     "plasma-discover",
 ];
-const opacity = 0.72;
+const opacity = 0.62;
 
 function frost(window) {
     if (window.normalWindow && classes.includes(window.resourceClass)) {
