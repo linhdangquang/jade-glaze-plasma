@@ -1,38 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <g fill="#f0f9f4" stroke="none">
+  <defs>
+    <linearGradient id="glass" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="64">
+      <stop stop-color="#edf8f3" stop-opacity=".52"/>
+      <stop offset=".5" stop-color="#d8eee4" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#c4dfd2" stop-opacity=".3"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#glass)" stroke="none">
     <rect id="center" x="16" y="16" width="32" height="32"/>
     <g id="top">
-      <rect x="16" width="32" height="16"/>
-      <path fill="#89b6a8" d="M16 0h32v1H16z"/>
+      <rect x="16" y="1" width="32" height="15"/>
+      <path fill="#ffffff" fill-opacity=".68" d="M16 0h32v1H16z"/>
     </g>
     <g id="bottom">
-      <rect x="16" y="48" width="32" height="16"/>
-      <path fill="#89b6a8" d="M16 63h32v1H16z"/>
+      <rect x="16" y="48" width="32" height="15"/>
+      <path fill="#5d8f83" fill-opacity=".55" d="M16 63h32v1H16z"/>
     </g>
     <g id="left">
-      <rect y="16" width="16" height="32"/>
-      <path fill="#89b6a8" d="M0 16h1v32H0z"/>
+      <rect x="1" y="16" width="15" height="32"/>
+      <path fill="#5d8f83" fill-opacity=".55" d="M0 16h1v32H0z"/>
     </g>
     <g id="right">
-      <rect x="48" y="16" width="16" height="32"/>
-      <path fill="#89b6a8" d="M63 16h1v32h-1z"/>
+      <rect x="48" y="16" width="15" height="32"/>
+      <path fill="#5d8f83" fill-opacity=".55" d="M63 16h1v32h-1z"/>
     </g>
     <g id="topleft">
-      <path fill="#89b6a8" d="M0 16A16 16 0 0 1 16 0v16z"/>
+      <path fill="#5d8f83" fill-opacity=".55" d="M0 16A16 16 0 0 1 16 0v1A15 15 0 0 0 1 16z"/>
       <path d="M1 16A15 15 0 0 1 16 1v15z"/>
     </g>
     <g id="topright">
-      <path fill="#89b6a8" d="M48 0a16 16 0 0 1 16 16H48z"/>
+      <path fill="#5d8f83" fill-opacity=".55" d="M48 0a16 16 0 0 1 16 16h-1A15 15 0 0 0 48 1z"/>
       <path d="M48 1a15 15 0 0 1 15 15H48z"/>
     </g>
     <g id="bottomleft">
-      <path fill="#89b6a8" d="M0 48h16v16A16 16 0 0 1 0 48z"/>
+      <path fill="#5d8f83" fill-opacity=".55" d="M0 48h1a15 15 0 0 0 15 15v1A16 16 0 0 1 0 48z"/>
       <path d="M1 48h15v15A15 15 0 0 1 1 48z"/>
     </g>
     <g id="bottomright">
-      <path fill="#89b6a8" d="M48 48h16a16 16 0 0 1-16 16z"/>
+      <path fill="#5d8f83" fill-opacity=".55" d="M64 48a16 16 0 0 1-16 16v-1a15 15 0 0 0 15-15z"/>
       <path d="M48 48h15a15 15 0 0 1-15 15z"/>
     </g>
+  </g>
+  <g fill="#000">
+    <rect id="mask-center" x="16" y="16" width="32" height="32"/>
+    <rect id="mask-top" x="16" width="32" height="16"/>
+    <rect id="mask-bottom" x="16" y="48" width="32" height="16"/>
+    <rect id="mask-left" y="16" width="16" height="32"/>
+    <rect id="mask-right" x="48" y="16" width="16" height="32"/>
+    <path id="mask-topleft" d="M0 16A16 16 0 0 1 16 0v16z"/>
+    <path id="mask-topright" d="M48 0a16 16 0 0 1 16 16H48z"/>
+    <path id="mask-bottomleft" d="M0 48h16v16A16 16 0 0 1 0 48z"/>
+    <path id="mask-bottomright" d="M48 48h16a16 16 0 0 1-16 16z"/>
   </g>
   <g fill="#000">
     <rect id="hint-top-margin" x="28" width="1" height="5"/>

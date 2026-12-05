@@ -27,8 +27,8 @@ IntensityAmount=0
 IntensityEffect=0
 
 [Colors:Button]
-BackgroundAlternate=#d8e2f1e9
-BackgroundNormal=#d8e2f1e9
+BackgroundAlternate=#e2d3e8dc
+BackgroundNormal=#e2e0f2e8
 DecorationFocus=47,112,101
 DecorationHover=47,112,101
 ForegroundActive=43,102,92
@@ -111,8 +111,8 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [Colors:View]
-BackgroundAlternate=#d8cfe6da
-BackgroundNormal=#d8cfe6da
+BackgroundAlternate=#e2c4ddcf
+BackgroundNormal=#e2d0e6da
 DecorationFocus=47,112,101
 DecorationHover=47,112,101
 ForegroundActive=43,102,92
@@ -125,8 +125,8 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [Colors:Window]
-BackgroundAlternate=#d8d9ece2
-BackgroundNormal=#d8d9ece2
+BackgroundAlternate=#e2cbe2d5
+BackgroundNormal=#e2d6ebdf
 DecorationFocus=47,112,101
 DecorationHover=47,112,101
 ForegroundActive=43,102,92
