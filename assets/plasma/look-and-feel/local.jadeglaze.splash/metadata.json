@@ -1,0 +1,11 @@
+{
+    "KPlugin": {
+        "Id": "local.jadeglaze.splash",
+        "Name": "Jade Glaze",
+        "Description": "Fractured celadon splash screen",
+        "Icon": "preferences-desktop-theme",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "5.0",
+    "KPackageStructure": "Plasma/LookAndFeel"
+}

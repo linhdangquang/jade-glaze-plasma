@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Id": "local.jadeglaze.storage",
+        "Name": "Jade Glaze · Storage",
+        "Description": "Available storage and disk usage",
+        "Icon": "drive-harddisk",
+        "Category": "System Information",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

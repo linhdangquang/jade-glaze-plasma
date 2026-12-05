@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Id": "jade-glaze",
+        "Name": "Jade Glaze",
+        "Description": "A celadon panel with Breeze controls",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "5.0"
+}

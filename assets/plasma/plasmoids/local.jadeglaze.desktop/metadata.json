@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Id": "local.jadeglaze.desktop",
+        "Name": "Jade Glaze · Clock & System",
+        "Description": "Clock, calendar, CPU, memory and storage for the desktop",
+        "Icon": "preferences-system-time",
+        "Category": "System Information",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
