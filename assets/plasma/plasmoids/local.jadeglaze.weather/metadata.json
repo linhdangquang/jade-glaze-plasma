@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Id": "local.jadeglaze.weather",
+        "Name": "Jade Glaze · Weather",
+        "Description": "Current conditions for Hà Nội",
+        "Icon": "weather-few-clouds",
+        "Category": "Weather",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

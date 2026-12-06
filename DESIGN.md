@@ -75,6 +75,7 @@ The clock and its analog dial sit directly on the wallpaper. An 18-pixel radius 
 ## Components
 
 - **Status widget:** The clock opens the calendar. CPU, RAM and system-volume usage and capacity share one horizontal strip.
+- **Weather widget:** Current conditions, daily range and sunrise/sunset for Hà Nội, refreshed every 30 minutes.
 - **Top bar:** Holds the launcher, pager, Global Menu, system tray, clock, and Show Desktop.
 - **Dock:** Holds pinned and running apps with native Plasma states.
 - **Icons:** Celadon folders, Trash and network places use dark jade details; Breeze supplies app logos and file-type icons.

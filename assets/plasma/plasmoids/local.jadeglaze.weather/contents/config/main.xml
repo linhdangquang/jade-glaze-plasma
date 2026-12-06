@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <group name="General">
+    <entry name="latitude" type="String">
+      <default>21.0278</default>
+    </entry>
+    <entry name="longitude" type="String">
+      <default>105.8342</default>
+    </entry>
+    <entry name="place" type="String">
+      <default>Hà Nội</default>
+    </entry>
+  </group>
+</kcfg>
